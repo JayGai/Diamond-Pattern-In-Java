@@ -1,3 +1,5 @@
+import java.util.*;
+
 public class Main {
     public static void jay(int a){
                 for(int i = 1 ; i<=a;i++){
@@ -20,6 +22,8 @@ public class Main {
         }
     }
     public static void main(String [] args){
-        jay(5);
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        jay(a);
     }
 }
